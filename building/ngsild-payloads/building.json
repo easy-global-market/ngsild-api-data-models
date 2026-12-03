@@ -64,8 +64,16 @@
     "type": "Relationship",
     "object": "urn:ngsi-ld:WeeklySchedule:example-office-hours"
   },
-  "hasWeatherInformation": {
-    "type": "Relationship",
-    "object": "urn:ngsi-ld:WeatherInformation:example-station"
-  }
+  "hasWeatherInformation": [
+    {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:WeatherInformation:example-station",
+      "datasetId": "urn:ngsi-ld:Dataset:weather:1"
+    },
+    {
+      "type": "Relationship",
+      "object": "urn:ngsi-ld:WeatherInformation:example-town-hall-roof",
+      "datasetId": "urn:ngsi-ld:Dataset:weather:2"
+    }
+  ]
 }

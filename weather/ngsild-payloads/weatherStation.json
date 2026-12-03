@@ -19,10 +19,27 @@
     "type": "Property",
     "value": "06999001"
   },
-  "temperature": {
-    "type": "Property",
-    "value": 12.4,
-    "unitCode": "CEL",
-    "observedAt": "2026-12-01T09:00:00Z"
-  }
+  "temperature": [
+    {
+      "type": "Property",
+      "value": 12.4,
+      "unitCode": "CEL",
+      "observedAt": "2026-12-01T09:00:00Z",
+      "datasetId": "urn:ngsi-ld:Dataset:MeteoFrance:temperature:PT1H"
+    },
+    {
+      "type": "Property",
+      "value": 6.1,
+      "unitCode": "CEL",
+      "observedAt": "2026-11-30T00:00:00Z",
+      "datasetId": "urn:ngsi-ld:Dataset:MeteoFrance:temperatureMin:P1D"
+    },
+    {
+      "type": "Property",
+      "value": 15.8,
+      "unitCode": "CEL",
+      "observedAt": "2026-11-30T00:00:00Z",
+      "datasetId": "urn:ngsi-ld:Dataset:MeteoFrance:temperatureMax:P1D"
+    }
+  ]
 }

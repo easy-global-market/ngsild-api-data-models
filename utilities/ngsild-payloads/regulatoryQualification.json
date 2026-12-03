@@ -50,10 +50,6 @@
     "type": "Property",
     "value": 95
   },
-  "weatherStation": {
-    "type": "Property",
-    "value": "06999001"
-  },
   "reportingStartDay": {
     "type": "Property",
     "value": 1
