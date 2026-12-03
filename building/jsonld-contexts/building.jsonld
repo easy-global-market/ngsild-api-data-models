@@ -1,0 +1,23 @@
+{
+    "@context": {
+        "Asset": "https://vocab.egm.io/Asset",
+        "Building": "https://vocab.egm.io/Building",
+        "Site": "https://vocab.egm.io/Site",
+        "Space": "https://vocab.egm.io/Space",
+        "Storey": "https://vocab.egm.io/Storey",
+        "Usage": "https://vocab.egm.io/Usage",
+        "elevation": "https://vocab.egm.io/elevation",
+        "floorArea": "https://vocab.egm.io/floorArea",
+        "functionalZone": "https://vocab.egm.io/functionalZone",
+        "hasSchedule": "https://vocab.egm.io/hasSchedule",
+        "hasUsage": "https://vocab.egm.io/hasUsage",
+        "level": "https://vocab.egm.io/level",
+        "nomenclatureSource": "https://vocab.egm.io/nomenclatureSource",
+        "occupants": "https://vocab.egm.io/occupants",
+        "refBuilding": "https://vocab.egm.io/refBuilding",
+        "rnb": "https://vocab.egm.io/rnb",
+        "rnbId": "https://vocab.egm.io/rnbId",
+        "spaceType": "https://vocab.egm.io/spaceType",
+        "thresholds": "https://vocab.egm.io/thresholds"
+    }
+}

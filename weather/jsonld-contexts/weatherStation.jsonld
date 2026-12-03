@@ -1,0 +1,6 @@
+{
+    "@context": {
+        "hasWeatherInformation": "https://vocab.egm.io/hasWeatherInformation",
+        "operatStationCode": "https://vocab.egm.io/operatStationCode"
+    }
+}

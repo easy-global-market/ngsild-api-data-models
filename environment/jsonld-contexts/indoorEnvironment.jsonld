@@ -1,0 +1,6 @@
+{
+    "@context": {
+        "occupancy": "https://vocab.egm.io/occupancy",
+        "temperatureSetpoint": "https://vocab.egm.io/temperatureSetpoint"
+    }
+}

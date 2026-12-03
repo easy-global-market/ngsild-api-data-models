@@ -1,0 +1,31 @@
+{
+    "@context": {
+        "Organization": "https://vocab.egm.io/Organization",
+        "Person": "https://vocab.egm.io/Person",
+        "addressCountry": "https://vocab.egm.io/addressCountry",
+        "addressLocality": "https://vocab.egm.io/addressLocality",
+        "city": "https://vocab.egm.io/city",
+        "code": "https://vocab.egm.io/code",
+        "email": "https://vocab.egm.io/email",
+        "endDate": "https://vocab.egm.io/endDate",
+        "extendedAddress": "https://vocab.egm.io/extendedAddress",
+        "hasPart": "https://vocab.egm.io/hasPart",
+        "holder": "https://vocab.egm.io/holder",
+        "identifier": "https://vocab.egm.io/identifier",
+        "identifierType": "https://vocab.egm.io/identifierType",
+        "isContainedIn": "https://vocab.egm.io/isContainedIn",
+        "isPartOf": "https://vocab.egm.io/isPartOf",
+        "name": "https://schema.org/name",
+        "otherIdentifierName": "https://vocab.egm.io/otherIdentifierName",
+        "postalAddress": "https://vocab.egm.io/postalAddress",
+        "postalCode": "https://schema.org/postalCode",
+        "priority": "https://vocab.egm.io/priority",
+        "reference": "https://vocab.egm.io/reference",
+        "siren": "https://vocab.egm.io/siren",
+        "siret": "https://vocab.egm.io/siret",
+        "startDate": "https://vocab.egm.io/startDate",
+        "streetAddress": "https://vocab.egm.io/streetAddress",
+        "telephone": "https://vocab.egm.io/telephone",
+        "year": "https://vocab.egm.io/year"
+    }
+}
