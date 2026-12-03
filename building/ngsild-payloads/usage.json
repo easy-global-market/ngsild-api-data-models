@@ -1,0 +1,15 @@
+{
+  "id": "urn:ngsi-ld:Usage:example-offices",
+  "type": "Usage",
+  "name": {
+    "type": "Property",
+    "value": "Bureaux"
+  },
+  "thresholds": {
+    "type": "JsonProperty",
+    "json": {
+      "co2Watch": 800,
+      "co2Action": 1200
+    }
+  }
+}

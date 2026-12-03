@@ -1,0 +1,32 @@
+{
+  "id": "urn:ngsi-ld:FrameworkContract:example-electricity-2026-2027",
+  "type": "FrameworkContract",
+  "name": {
+    "type": "Property",
+    "value": "Marché électricité 2026-2027"
+  },
+  "reference": {
+    "type": "Property",
+    "value": "ME-2026-2027"
+  },
+  "fluidType": {
+    "type": "Property",
+    "value": "electricity"
+  },
+  "buyer": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Organization:example-town"
+  },
+  "supplier": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Organization:example-supplier"
+  },
+  "startDate": {
+    "type": "Property",
+    "value": "2026-01-01T00:00:00Z"
+  },
+  "endDate": {
+    "type": "Property",
+    "value": "2027-12-31T23:59:59Z"
+  }
+}

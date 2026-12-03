@@ -1,0 +1,12 @@
+{
+  "id": "urn:ngsi-ld:Person:example-tenant",
+  "type": "Person",
+  "name": {
+    "type": "Property",
+    "value": "Association La Cafétéria"
+  },
+  "email": {
+    "type": "Property",
+    "value": "contact@example.org"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "urn:ngsi-ld:WeatherInformation:example-station",
+  "type": "WeatherInformation",
+  "name": {
+    "type": "Property",
+    "value": "Station météo de Démo-sur-Mer"
+  },
+  "location": {
+    "type": "GeoProperty",
+    "value": {
+      "type": "Point",
+      "coordinates": [
+        7.05,
+        43.62
+      ]
+    }
+  },
+  "operatStationCode": {
+    "type": "Property",
+    "value": "06999001"
+  },
+  "temperature": {
+    "type": "Property",
+    "value": 12.4,
+    "unitCode": "CEL",
+    "observedAt": "2026-12-01T09:00:00Z"
+  }
+}

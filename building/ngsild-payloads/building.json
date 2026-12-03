@@ -1,0 +1,66 @@
+{
+  "id": "urn:ngsi-ld:Building:example-town-hall",
+  "type": "Building",
+  "name": {
+    "type": "Property",
+    "value": "Hôtel de ville"
+  },
+  "location": {
+    "type": "GeoProperty",
+    "value": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            7.05,
+            43.62
+          ],
+          [
+            7.0506,
+            43.62
+          ],
+          [
+            7.0506,
+            43.6204
+          ],
+          [
+            7.05,
+            43.6204
+          ],
+          [
+            7.05,
+            43.62
+          ]
+        ]
+      ]
+    }
+  },
+  "rnb": {
+    "type": "JsonProperty",
+    "json": {
+      "rnb_id": "XXXXXXXXXXXX"
+    }
+  },
+  "floorArea": {
+    "type": "Property",
+    "value": 2400,
+    "unitCode": "MTK"
+  },
+  "isPartOf": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Site:example-town-centre"
+  },
+  "hasUsage": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Usage:example-offices",
+    "datasetId": "urn:ngsi-ld:Dataset:offices"
+  },
+  "hasSchedule": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:WeeklySchedule:example-office-hours"
+  },
+  "hasWeatherInformation": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:WeatherInformation:example-station"
+  }
+}

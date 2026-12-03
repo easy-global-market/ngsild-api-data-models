@@ -1,0 +1,116 @@
+{
+  "id": "urn:ngsi-ld:Lot:example-electricity-2026-2027-lot-1",
+  "type": "Lot",
+  "name": {
+    "type": "Property",
+    "value": "Lot 1 – C4"
+  },
+  "lotNumber": {
+    "type": "Property",
+    "value": "ME-2026-2027:L1"
+  },
+  "isPartOf": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:FrameworkContract:example-electricity-2026-2027"
+  },
+  "renewalStatus": {
+    "type": "Property",
+    "value": "notStarted"
+  },
+  "startDate": {
+    "type": "Property",
+    "value": "2026-01-01T00:00:00Z"
+  },
+  "endDate": {
+    "type": "Property",
+    "value": "2027-12-31T23:59:59Z"
+  },
+  "contractedPrice": [
+    {
+      "type": "Property",
+      "value": 142.5,
+      "unitCode": "EUR",
+      "datasetId": "urn:ngsi-ld:Dataset:C4:energy:HPH:2026",
+      "pricingGroup": {
+        "type": "Property",
+        "value": "C4"
+      },
+      "component": {
+        "type": "Property",
+        "value": "energy"
+      },
+      "timeClass": {
+        "type": "Property",
+        "value": "HPH"
+      },
+      "priceUnit": {
+        "type": "Property",
+        "value": "MWH"
+      },
+      "validFrom": {
+        "type": "Property",
+        "value": "2026-01-01"
+      },
+      "validTo": {
+        "type": "Property",
+        "value": "2026-12-31"
+      }
+    },
+    {
+      "type": "Property",
+      "value": 118.3,
+      "unitCode": "EUR",
+      "datasetId": "urn:ngsi-ld:Dataset:C4:energy:HCH:2026",
+      "pricingGroup": {
+        "type": "Property",
+        "value": "C4"
+      },
+      "component": {
+        "type": "Property",
+        "value": "energy"
+      },
+      "timeClass": {
+        "type": "Property",
+        "value": "HCH"
+      },
+      "priceUnit": {
+        "type": "Property",
+        "value": "MWH"
+      },
+      "validFrom": {
+        "type": "Property",
+        "value": "2026-01-01"
+      },
+      "validTo": {
+        "type": "Property",
+        "value": "2026-12-31"
+      }
+    },
+    {
+      "type": "Property",
+      "value": 1460,
+      "unitCode": "EUR",
+      "datasetId": "urn:ngsi-ld:Dataset:C4:subscription:2026",
+      "pricingGroup": {
+        "type": "Property",
+        "value": "C4"
+      },
+      "component": {
+        "type": "Property",
+        "value": "subscription"
+      },
+      "priceUnit": {
+        "type": "Property",
+        "value": "YEAR"
+      },
+      "validFrom": {
+        "type": "Property",
+        "value": "2026-01-01"
+      },
+      "validTo": {
+        "type": "Property",
+        "value": "2026-12-31"
+      }
+    }
+  ]
+}

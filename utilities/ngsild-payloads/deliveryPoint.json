@@ -1,0 +1,76 @@
+{
+  "id": "urn:ngsi-ld:DeliveryPoint:example-electricity-town-hall",
+  "type": "DeliveryPoint",
+  "name": {
+    "type": "Property",
+    "value": "Hôtel de ville – électricité"
+  },
+  "deliveryPointNumber": {
+    "type": "Property",
+    "value": "99999999999999"
+  },
+  "fluidType": {
+    "type": "Property",
+    "value": "electricity"
+  },
+  "segment": {
+    "type": "Property",
+    "value": "C4"
+  },
+  "controlledAsset": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Building:example-town-hall"
+  },
+  "distributor": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Organization:example-distributor"
+  },
+  "relatedContract": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Contract:example-electricity-town-hall",
+    "datasetId": "urn:ngsi-ld:Dataset:contract:2026"
+  },
+  "subscribedPower": {
+    "type": "Property",
+    "value": 120,
+    "unitCode": "KVA"
+  },
+  "index": {
+    "type": "Property",
+    "value": 1254380.5,
+    "unitCode": "KWH",
+    "observedAt": "2026-11-30T23:00:00Z",
+    "datasetId": "urn:ngsi-ld:Dataset:Enedis:TOTAL:P1D",
+    "providedBy": {
+      "type": "Property",
+      "value": "distributor"
+    },
+    "meterReading": {
+      "type": "Property",
+      "value": "measured"
+    }
+  },
+  "consumption": [
+    {
+      "type": "Property",
+      "value": 812.4,
+      "unitCode": "KWH",
+      "observedAt": "2026-11-30T23:00:00Z",
+      "datasetId": "urn:ngsi-ld:Dataset:Enedis:energy:P1D"
+    },
+    {
+      "type": "Property",
+      "value": 18.6,
+      "unitCode": "KWH",
+      "observedAt": "2026-11-30T22:30:00Z",
+      "datasetId": "urn:ngsi-ld:Dataset:Enedis:energy:PT30M"
+    }
+  ],
+  "maxPower": {
+    "type": "Property",
+    "value": 96,
+    "unitCode": "KVA",
+    "observedAt": "2026-11-30T09:30:00Z",
+    "datasetId": "urn:ngsi-ld:Dataset:Enedis:maxPower:P1D"
+  }
+}

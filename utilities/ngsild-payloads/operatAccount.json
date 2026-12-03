@@ -1,0 +1,32 @@
+{
+  "id": "urn:ngsi-ld:OperatAccount:example-energy-manager",
+  "type": "OperatAccount",
+  "name": {
+    "type": "Property",
+    "value": "Martin"
+  },
+  "givenName": {
+    "type": "Property",
+    "value": "Alex"
+  },
+  "email": {
+    "type": "Property",
+    "value": "energie@example.org"
+  },
+  "telephone": {
+    "type": "Property",
+    "value": "00 00 00 00 00"
+  },
+  "profile": {
+    "type": "Property",
+    "value": "REP_STRUCT"
+  },
+  "isMandated": {
+    "type": "Property",
+    "value": false
+  },
+  "hasNewsletterSubscription": {
+    "type": "Property",
+    "value": false
+  }
+}

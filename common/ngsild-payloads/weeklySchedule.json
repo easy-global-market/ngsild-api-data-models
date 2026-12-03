@@ -1,0 +1,52 @@
+{
+  "id": "urn:ngsi-ld:WeeklySchedule:example-office-hours",
+  "type": "WeeklySchedule",
+  "name": {
+    "type": "Property",
+    "value": "Horaires d'ouverture des bureaux"
+  },
+  "timeSlots": [
+    {
+      "type": "Property",
+      "value": "Semaine",
+      "datasetId": "urn:ngsi-ld:Dataset:timeSlot:1",
+      "days": {
+        "type": "Property",
+        "value": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "startTime": {
+        "type": "Property",
+        "value": "08:00"
+      },
+      "endTime": {
+        "type": "Property",
+        "value": "18:00"
+      }
+    },
+    {
+      "type": "Property",
+      "value": "Samedi matin",
+      "datasetId": "urn:ngsi-ld:Dataset:timeSlot:2",
+      "days": {
+        "type": "Property",
+        "value": [
+          6
+        ]
+      },
+      "startTime": {
+        "type": "Property",
+        "value": "09:00"
+      },
+      "endTime": {
+        "type": "Property",
+        "value": "12:00"
+      }
+    }
+  ]
+}

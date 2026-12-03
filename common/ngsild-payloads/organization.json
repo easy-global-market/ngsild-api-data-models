@@ -1,0 +1,32 @@
+{
+  "id": "urn:ngsi-ld:Organization:example-town",
+  "type": "Organization",
+  "name": {
+    "type": "Property",
+    "value": "Commune de Démo"
+  },
+  "siren": {
+    "type": "Property",
+    "value": "999999999"
+  },
+  "siret": {
+    "type": "Property",
+    "value": "99999999900018"
+  },
+  "postalAddress": {
+    "type": "Property",
+    "value": "1 place de la Mairie",
+    "postalCode": {
+      "type": "Property",
+      "value": "06999"
+    },
+    "addressLocality": {
+      "type": "Property",
+      "value": "Démo-sur-Mer"
+    },
+    "addressCountry": {
+      "type": "Property",
+      "value": "FR"
+    }
+  }
+}

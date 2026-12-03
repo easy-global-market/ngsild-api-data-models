@@ -1,0 +1,45 @@
+{
+  "id": "urn:ngsi-ld:BuildingAutomationSystem:example-town-hall",
+  "type": "BuildingAutomationSystem",
+  "name": {
+    "type": "Property",
+    "value": "GTB – Hôtel de ville"
+  },
+  "refBuilding": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Building:example-town-hall"
+  },
+  "hvacPower": {
+    "type": "Property",
+    "value": 180,
+    "unitCode": "KWT"
+  },
+  "bacsStatus": {
+    "type": "Property",
+    "value": "compliant"
+  },
+  "automationFunctions": {
+    "type": "Property",
+    "value": [
+      "regulation",
+      "scheduling",
+      "continuousMonitoring",
+      "benchmarking",
+      "lossDetection",
+      "interoperability",
+      "manualOverride"
+    ]
+  },
+  "installationDate": {
+    "type": "Property",
+    "value": "2024-03-01T00:00:00Z"
+  },
+  "lastInspectionDate": {
+    "type": "Property",
+    "value": "2025-03-15T00:00:00Z"
+  },
+  "nextInspectionDate": {
+    "type": "Property",
+    "value": "2030-03-15T00:00:00Z"
+  }
+}

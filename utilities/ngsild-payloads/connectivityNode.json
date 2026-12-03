@@ -1,0 +1,39 @@
+{
+  "id": "urn:ngsi-ld:ConnectivityNode:example-town-hall-cafeteria",
+  "type": "ConnectivityNode",
+  "name": {
+    "type": "Property",
+    "value": "Départ cafétéria"
+  },
+  "deliveryPointNumber": {
+    "type": "Property",
+    "value": "TGBT-D04"
+  },
+  "fluidType": {
+    "type": "Property",
+    "value": "electricity"
+  },
+  "serviceDomain": {
+    "type": "Property",
+    "value": "business"
+  },
+  "phaseCode": {
+    "type": "Property",
+    "value": "ABCN"
+  },
+  "isPartOf": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Cabinet:example-town-hall-main-board"
+  },
+  "isFedBy": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:ConnectivityNode:example-town-hall-main-board-input"
+  },
+  "index": {
+    "type": "Property",
+    "value": 48210,
+    "unitCode": "KWH",
+    "observedAt": "2026-12-01T08:00:00Z",
+    "datasetId": "urn:ngsi-ld:Dataset:subMetering"
+  }
+}

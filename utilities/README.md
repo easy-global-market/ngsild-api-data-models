@@ -30,6 +30,15 @@ can reuse have their own folder; the utilities-specific ones are in this folder.
 The compound imports, in this order: `twinPicks-compound` (templates, use cases, workflows and events, devices, and
 the NGSI-LD core context), `environment.jsonld`, `weather.jsonld`, then the files above.
 
+## Examples
+
+One example per type, in normalized form, in the `ngsild-payloads/` folder of the file that defines the type:
+[common](../common/ngsild-payloads/), [building](../building/ngsild-payloads/),
+[weather](../weather/ngsild-payloads/weatherStation.json) and [utilities](ngsild-payloads/). They describe one
+fictitious town hall (`urn:ngsi-ld:<Type>:example-…`) and link to each other: its building, meter and sub-meter, supply
+contract, invoice, energy action and target, BACS and OPERAT declaration. All names and identifiers are fictitious.
+Send them with the `utilities-compound` context in the `Link` header.
+
 ## Rules
 
 - Every term is `https://vocab.egm.io/<term>`, except `name` and `postalCode` (`https://schema.org/…`, as in the

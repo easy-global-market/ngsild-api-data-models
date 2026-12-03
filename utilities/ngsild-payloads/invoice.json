@@ -1,0 +1,51 @@
+{
+  "id": "urn:ngsi-ld:Invoice:example-FAC-0001",
+  "type": "Invoice",
+  "name": {
+    "type": "Property",
+    "value": "FAC-0001"
+  },
+  "invoiceNumber": {
+    "type": "Property",
+    "value": "FAC-0001"
+  },
+  "invoiceType": {
+    "type": "Property",
+    "value": "invoice"
+  },
+  "supplier": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Organization:example-supplier"
+  },
+  "billingAccount": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:BillingAccount:example-town"
+  },
+  "issueDate": {
+    "type": "Property",
+    "value": "2026-12-05T00:00:00Z"
+  },
+  "dueDate": {
+    "type": "Property",
+    "value": "2027-01-04T00:00:00Z"
+  },
+  "totalExclVAT": {
+    "type": "Property",
+    "value": 2418.6,
+    "unitCode": "EUR"
+  },
+  "totalVAT": {
+    "type": "Property",
+    "value": 483.72,
+    "unitCode": "EUR"
+  },
+  "totalInclVAT": {
+    "type": "Property",
+    "value": 2902.32,
+    "unitCode": "EUR"
+  },
+  "sourceDocument": {
+    "type": "Property",
+    "value": "https://example.org/invoices/FAC-0001.pdf"
+  }
+}
