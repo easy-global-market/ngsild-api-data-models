@@ -29,6 +29,10 @@
     "type": "Relationship",
     "object": "urn:ngsi-ld:ConnectivityNode:example-town-hall-main-board-input"
   },
+  "controlledAsset": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Building:example-town-hall"
+  },
   "index": {
     "type": "Property",
     "value": 48210,

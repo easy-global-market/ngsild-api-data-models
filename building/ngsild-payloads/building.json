@@ -46,6 +46,11 @@
     "value": 2400,
     "unitCode": "MTK"
   },
+  "height": {
+    "type": "Property",
+    "value": 12,
+    "unitCode": "MTR"
+  },
   "isPartOf": {
     "type": "Relationship",
     "object": "urn:ngsi-ld:Site:example-town-centre"

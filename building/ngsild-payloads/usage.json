@@ -5,6 +5,14 @@
     "type": "Property",
     "value": "Bureaux"
   },
+  "code": {
+    "type": "Property",
+    "value": "020"
+  },
+  "nomenclatureSource": {
+    "type": "Property",
+    "value": "M57"
+  },
   "thresholds": {
     "type": "JsonProperty",
     "json": {

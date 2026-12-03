@@ -5,6 +5,10 @@
     "type": "Property",
     "value": "Relamping LED des bureaux"
   },
+  "description": {
+    "type": "Property",
+    "value": "Remplacement des tubes fluorescents des bureaux par des luminaires LED"
+  },
   "refBuilding": {
     "type": "Relationship",
     "object": "urn:ngsi-ld:Building:example-town-hall"
