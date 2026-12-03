@@ -2,6 +2,7 @@
     "@context": {
         "DataPoint": "https://vocab.egm.io/DataPoint",
         "DegreeDays": "https://vocab.egm.io/DegreeDays",
+        "hasWeatherInformation": "https://vocab.egm.io/hasWeatherInformation",
         "WeatherForcasted": "https://vocab.egm.io/WeatherForcasted",
         "WeatherInformation": "https://vocab.egm.io/WeatherInformation",
         "WeatherObserved": "https://vocab.egm.io/WeatherObserved",

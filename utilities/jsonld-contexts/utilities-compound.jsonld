@@ -3,19 +3,13 @@
         "https://easy-global-market.github.io/ngsild-api-data-models/twinPicks/jsonld-contexts/twinPicks-compound.jsonld",
         "https://easy-global-market.github.io/ngsild-api-data-models/environment/jsonld-contexts/environment.jsonld",
         "https://easy-global-market.github.io/ngsild-api-data-models/weather/jsonld-contexts/weather.jsonld",
-        "https://easy-global-market.github.io/ngsild-api-data-models/alertEventRisk/jsonld-contexts/alertEventRisk.jsonld",
         "https://easy-global-market.github.io/ngsild-api-data-models/common/jsonld-contexts/common.jsonld",
         "https://easy-global-market.github.io/ngsild-api-data-models/building/jsonld-contexts/building.jsonld",
-        "https://easy-global-market.github.io/ngsild-api-data-models/calendar/jsonld-contexts/schedule.jsonld",
-        "https://easy-global-market.github.io/ngsild-api-data-models/environment/jsonld-contexts/indoorEnvironment.jsonld",
-        "https://easy-global-market.github.io/ngsild-api-data-models/weather/jsonld-contexts/weatherStation.jsonld",
         "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/metering.jsonld",
         "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/procurement.jsonld",
         "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/billing.jsonld",
         "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/energyPerformance.jsonld",
         "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/compliance.jsonld",
-        "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/buildingAutomation.jsonld",
-        "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/operat.jsonld",
-        "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context-v1.8.jsonld"
+        "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/operat.jsonld"
     ]
 }

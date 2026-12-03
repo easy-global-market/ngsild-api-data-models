@@ -1,6 +1,5 @@
 {
     "@context": {
-        "Client": "https://vocab.egm.io/Client",
         "Contract": "https://vocab.egm.io/Contract",
         "FrameworkContract": "https://vocab.egm.io/FrameworkContract",
         "Lot": "https://vocab.egm.io/Lot",

@@ -12,45 +12,42 @@ https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-con
 
 ## Files
 
-Files are split by domain to stay readable. Domains that other offers can reuse have their own folder; the
-utilities-specific ones are in this folder.
+Files are split by domain to stay readable, and are meant to be mixed into offer compounds. Domains that other offers
+can reuse have their own folder; the utilities-specific ones are in this folder.
 
 | File | Contents |
 |---|---|
-| [common/common.jsonld](../common/jsonld-contexts/common.jsonld) | Generic terms: names, addresses, identifiers (SIREN, SIRET), `Organization`, `Person`, `isPartOf`, dates |
-| [building/building.jsonld](../building/jsonld-contexts/building.jsonld) | `Site`, `Building`, `Storey`, `Space`, `Usage`, floor areas, RNB id |
-| [calendar/schedule.jsonld](../calendar/jsonld-contexts/schedule.jsonld) | `WeeklySchedule` and its time slots, opening hours |
-| [environment/indoorEnvironment.jsonld](../environment/jsonld-contexts/indoorEnvironment.jsonld) | Indoor measurements not in `environment.jsonld`: `temperatureSetpoint`, `occupancy` |
-| [weather/weatherStation.jsonld](../weather/jsonld-contexts/weatherStation.jsonld) | Link from a building to its weather station, OPERAT station code |
+| [common/common.jsonld](../common/jsonld-contexts/common.jsonld) | Generic terms: names, addresses, identifiers (SIREN, SIRET), `Organization`, `Person`, `isPartOf`, dates, `WeeklySchedule` and opening hours |
+| [building/building.jsonld](../building/jsonld-contexts/building.jsonld) | `Site`, `Building`, `Storey`, `Space`, `Usage`, floor areas, RNB id, space measurements (`occupancy`, `temperatureSetpoint`), `BuildingAutomationSystem` (BACS) |
+| [weather/weather.jsonld](../weather/jsonld-contexts/weather.jsonld) | Existing weather context, plus `hasWeatherInformation` |
 | [metering.jsonld](jsonld-contexts/metering.jsonld) | `DeliveryPoint`, metering tree (`ConnectivityNode`, `Cabinet`, `isFedBy`), readings and electrical measurements |
 | [procurement.jsonld](jsonld-contexts/procurement.jsonld) | `FrameworkContract`, `Lot`, `Contract`, `RebillingContract`, prices |
 | [billing.jsonld](jsonld-contexts/billing.jsonld) | `BillingAccount`, `Invoice`, `InvoiceDetail`, amounts, review |
 | [energyPerformance.jsonld](jsonld-contexts/energyPerformance.jsonld) | `EnergyAction`, `EnergyTarget` |
 | [compliance.jsonld](jsonld-contexts/compliance.jsonld) | `ComplianceEvidence` (generic regulatory evidence) |
-| [buildingAutomation.jsonld](jsonld-contexts/buildingAutomation.jsonld) | `BuildingAutomationSystem` (BACS decree) |
-| [operat.jsonld](jsonld-contexts/operat.jsonld) | Tertiary decree / OPERAT: `RegulatoryQualification`, `EnergyDeclaration`, `OperatStructure`, `OperatAccount`, `TechnicalFile` |
+| [operat.jsonld](jsonld-contexts/operat.jsonld) | Tertiary decree / OPERAT: `RegulatoryQualification`, `EnergyDeclaration`, `OperatStructure`, `OperatAccount`, `TechnicalFile`, OPERAT weather station code |
 
-The compound also imports `twinPicks-compound` (templates, use cases, workflows, devices), `environment.jsonld`,
-`weather.jsonld` and `alertEventRisk.jsonld`, and ends with the NGSI-LD core context.
+The compound imports, in this order: `twinPicks-compound` (templates, use cases, workflows and events, devices, and
+the NGSI-LD core context), `environment.jsonld`, `weather.jsonld`, then the files above.
 
 ## Rules
 
 - Every term is `https://vocab.egm.io/<term>`, except `name` and `postalCode` (`https://schema.org/…`, as in the
-  existing contexts). The URI is what Stellio stores; the file a term sits in does not matter for the data, so a term
-  can move between files at any time, but its URI must never change.
-- A term is defined in one file only.
-- Terms of the NGSI-LD core context (`description`, `startAt`, `endAt`, `status`…) are not redefined: the core context
-  comes last and would override them anyway.
-- Existing files imported by other offers (`environment.jsonld`, `weather.jsonld`, `calendar.jsonld`) are not modified:
-  adding a term to them would change how data of those offers is read. New terms go in a new file of the same folder.
+  existing contexts). The URI is what Stellio stores: the file a term sits in does not matter for the data.
+- A term can be in several files when several offers need it, **always with the same URI**. Its URI must never change.
+- Terms of the NGSI-LD core context (`description`, `startAt`, `endAt`, `status`…) are never redefined: the core
+  context is `@protected`, and a later redefinition is a JSON-LD error.
+- Our files come after `twinPicks-compound`, so they decide when a term is defined in both. Today this only concerns
+  `startDate` and `endDate`: `https://vocab.egm.io/…` here (as in `energy-compound`, used by the invoices already in
+  production), `http://www.w3.org/ns/dcat#…` in `twinPicks-compound`.
+- Adding a term to an existing file imported by other offers changes how their data is read if they hold that term in
+  the default namespace: check the tenants first.
 
 ## Relation with `energy` and `utility-management`
 
 These files contain every term of [energy.jsonld](../energy/jsonld-contexts/energy.jsonld) and
-[utility-management.jsonld](../utility-management/jsonld-contexts/utility-management.jsonld) with the same URIs
-(except the core terms `description`, `startAt`, `endAt`). Those two files are left unchanged for now:
-`energy-compound` is used by production ingestion flows and `utility-management-compound` by the Building Management
-use case in production. They can later be reduced to imports of these files.
-
-One difference with `utility-management-compound`: `startDate` and `endDate` are `https://vocab.egm.io/…` here (as in
-`energy-compound`) where `utility-management-compound` gets `http://www.w3.org/ns/dcat#…` from `twinPicks-compound`.
+[utility-management.jsonld](../utility-management/jsonld-contexts/utility-management.jsonld) with the same URIs,
+except the core terms (`description`, `startAt`, `endAt`) and `Client`, which `authorization.jsonld` (in
+`twinPicks-compound`) already defines. Those two files are left unchanged for now: `energy-compound` is used by
+production ingestion flows and `utility-management-compound` by the Building Management use case in production. They
+can later be reduced to imports of these files.
