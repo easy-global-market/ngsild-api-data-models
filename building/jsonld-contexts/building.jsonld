@@ -7,6 +7,7 @@
         "Space": "https://vocab.egm.io/Space",
         "Storey": "https://vocab.egm.io/Storey",
         "Usage": "https://vocab.egm.io/Usage",
+        "assetCategory": "https://vocab.egm.io/assetCategory",
         "automationFunctions": "https://vocab.egm.io/automationFunctions",
         "bacsStatus": "https://vocab.egm.io/bacsStatus",
         "elevation": "https://vocab.egm.io/elevation",
