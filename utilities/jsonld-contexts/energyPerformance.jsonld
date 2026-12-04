@@ -1,0 +1,16 @@
+{
+    "@context": {
+        "EnergyAction": "https://vocab.egm.io/EnergyAction",
+        "EnergyTarget": "https://vocab.egm.io/EnergyTarget",
+        "absoluteTarget": "https://vocab.egm.io/absoluteTarget",
+        "actionCategory": "https://vocab.egm.io/actionCategory",
+        "climateAdjusted": "https://vocab.egm.io/climateAdjusted",
+        "estimatedSaving": "https://vocab.egm.io/estimatedSaving",
+        "investmentCost": "https://vocab.egm.io/investmentCost",
+        "reductionPercent": "https://vocab.egm.io/reductionPercent",
+        "refEnergyTarget": "https://vocab.egm.io/refEnergyTarget",
+        "referenceYear": "https://vocab.egm.io/referenceYear",
+        "targetSource": "https://vocab.egm.io/targetSource",
+        "targetYear": "https://vocab.egm.io/targetYear"
+    }
+}

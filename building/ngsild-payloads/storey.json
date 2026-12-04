@@ -1,0 +1,26 @@
+{
+  "id": "urn:ngsi-ld:Storey:example-town-hall-ground-floor",
+  "type": "Storey",
+  "name": {
+    "type": "Property",
+    "value": "Rez-de-chaussée"
+  },
+  "level": {
+    "type": "Property",
+    "value": 0
+  },
+  "elevation": {
+    "type": "Property",
+    "value": 0,
+    "unitCode": "MTR"
+  },
+  "height": {
+    "type": "Property",
+    "value": 3,
+    "unitCode": "MTR"
+  },
+  "isPartOf": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Building:example-town-hall"
+  }
+}

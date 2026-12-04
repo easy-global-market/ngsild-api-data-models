@@ -1,0 +1,44 @@
+{
+  "id": "urn:ngsi-ld:Contract:example-electricity-town-hall",
+  "type": "Contract",
+  "name": {
+    "type": "Property",
+    "value": "Contrat électricité – Hôtel de ville"
+  },
+  "reference": {
+    "type": "Property",
+    "value": "CT-0001"
+  },
+  "offerName": {
+    "type": "Property",
+    "value": "Offre marché C4"
+  },
+  "priceType": {
+    "type": "Property",
+    "value": "market"
+  },
+  "pricingGroup": {
+    "type": "Property",
+    "value": "C4"
+  },
+  "isPartOf": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Lot:example-electricity-2026-2027-lot-1"
+  },
+  "supplier": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Organization:example-supplier"
+  },
+  "billingAccount": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:BillingAccount:example-town"
+  },
+  "startDate": {
+    "type": "Property",
+    "value": "2026-01-01T00:00:00Z"
+  },
+  "endDate": {
+    "type": "Property",
+    "value": "2027-12-31T23:59:59Z"
+  }
+}

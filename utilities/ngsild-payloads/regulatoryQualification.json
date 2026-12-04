@@ -1,0 +1,127 @@
+{
+  "id": "urn:ngsi-ld:RegulatoryQualification:example-town-hall",
+  "type": "RegulatoryQualification",
+  "name": {
+    "type": "Property",
+    "value": "Qualification – Hôtel de ville"
+  },
+  "refBuilding": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Building:example-town-hall"
+  },
+  "operatId": {
+    "type": "Property",
+    "value": "99999999900018_06999_CSV_000001"
+  },
+  "operatSubjectQuality": {
+    "type": "Property",
+    "value": "PROP_OCCUPANT"
+  },
+  "operatSubjectCase": {
+    "type": "Property",
+    "value": "1A"
+  },
+  "activityCategory": {
+    "type": "Property",
+    "value": "offices"
+  },
+  "tertiaryFloorArea": {
+    "type": "Property",
+    "value": 2200,
+    "unitCode": "MTK"
+  },
+  "occupants": {
+    "type": "Property",
+    "value": 85
+  },
+  "weeklyOpeningHours": {
+    "type": "Property",
+    "value": 53
+  },
+  "isVacant": {
+    "type": "Property",
+    "value": false
+  },
+  "referenceYear": {
+    "type": "Property",
+    "value": 2020
+  },
+  "absoluteTarget2030": {
+    "type": "Property",
+    "value": 95
+  },
+  "reportingStartDay": {
+    "type": "Property",
+    "value": 1
+  },
+  "reportingStartMonth": {
+    "type": "Property",
+    "value": 1
+  },
+  "operatActivities": [
+    {
+      "type": "Property",
+      "value": "SCAP0401",
+      "datasetId": "urn:ngsi-ld:Dataset:SCAP0401",
+      "floorArea": {
+        "type": "Property",
+        "value": 2200
+      }
+    }
+  ],
+  "buildingUnits": [
+    {
+      "type": "Property",
+      "value": "Bâtiment principal",
+      "datasetId": "urn:ngsi-ld:Dataset:unit-1",
+      "cadastralPrefix": {
+        "type": "Property",
+        "value": "000"
+      },
+      "cadastralSection": {
+        "type": "Property",
+        "value": "AB"
+      },
+      "cadastralParcelNumber": {
+        "type": "Property",
+        "value": "0001"
+      },
+      "lotNumber": {
+        "type": "Property",
+        "value": "0"
+      }
+    }
+  ],
+  "establishmentIdentifier": {
+    "type": "Property",
+    "value": "99999999900018"
+  },
+  "establishmentIdentifierType": {
+    "type": "Property",
+    "value": "SIRET"
+  },
+  "isEstablishmentWithoutSiret": {
+    "type": "Property",
+    "value": false
+  },
+  "owner1Identifier": {
+    "type": "Property",
+    "value": "999999999"
+  },
+  "owner1IdentifierType": {
+    "type": "Property",
+    "value": "SIREN"
+  },
+  "owner1OwnershipStartDate": {
+    "type": "Property",
+    "value": "1990-01-01T00:00:00Z"
+  },
+  "occupantIdentifier": {
+    "type": "Property",
+    "value": "99999999900018"
+  },
+  "occupantIdentifierType": {
+    "type": "Property",
+    "value": "SIRET"
+  }
+}

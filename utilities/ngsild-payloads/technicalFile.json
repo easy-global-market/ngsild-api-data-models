@@ -1,0 +1,52 @@
+{
+  "id": "urn:ngsi-ld:TechnicalFile:example-town-hall",
+  "type": "TechnicalFile",
+  "name": {
+    "type": "Property",
+    "value": "Dossier technique – Hôtel de ville"
+  },
+  "refBuilding": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Building:example-town-hall"
+  },
+  "technicalFileReference": {
+    "type": "Property",
+    "value": "DT-0001"
+  },
+  "year": {
+    "type": "Property",
+    "value": 2025
+  },
+  "holder": {
+    "type": "Property",
+    "value": "PROPRIETAIRE"
+  },
+  "hasTechnicalModulation": {
+    "type": "Property",
+    "value": true
+  },
+  "hasArchitecturalModulation": {
+    "type": "Property",
+    "value": false
+  },
+  "hasEconomicModulation": {
+    "type": "Property",
+    "value": false
+  },
+  "technicalConstraintType": {
+    "type": "Property",
+    "value": "Façade classée : isolation par l'extérieur impossible"
+  },
+  "modulatedTarget2030": {
+    "type": "Property",
+    "value": 110
+  },
+  "isSamplingStudy": {
+    "type": "Property",
+    "value": false
+  },
+  "energyPerformanceStudySiren": {
+    "type": "Property",
+    "value": "888888888"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "urn:ngsi-ld:EnergyAction:example-town-hall-led",
+  "type": "EnergyAction",
+  "name": {
+    "type": "Property",
+    "value": "Relamping LED des bureaux"
+  },
+  "description": {
+    "type": "Property",
+    "value": "Remplacement des tubes fluorescents des bureaux par des luminaires LED"
+  },
+  "refBuilding": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Building:example-town-hall"
+  },
+  "refEnergyTarget": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:EnergyTarget:example-town-hall-tertiary-decree",
+    "datasetId": "urn:ngsi-ld:Dataset:target:1"
+  },
+  "actionCategory": {
+    "type": "Property",
+    "value": "lighting"
+  },
+  "fluidType": {
+    "type": "Property",
+    "value": "electricity"
+  },
+  "status": {
+    "type": "Property",
+    "value": "planned"
+  },
+  "priority": {
+    "type": "Property",
+    "value": "high"
+  },
+  "investmentCost": {
+    "type": "Property",
+    "value": 42000,
+    "unitCode": "EUR"
+  },
+  "estimatedSaving": {
+    "type": "Property",
+    "value": 25000,
+    "unitCode": "KWH"
+  },
+  "startDate": {
+    "type": "Property",
+    "value": "2027-02-01T00:00:00Z"
+  },
+  "endDate": {
+    "type": "Property",
+    "value": "2027-03-31T00:00:00Z"
+  }
+}

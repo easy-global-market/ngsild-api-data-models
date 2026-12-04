@@ -1,0 +1,33 @@
+{
+    "@context": {
+        "Contract": "https://vocab.egm.io/Contract",
+        "FrameworkContract": "https://vocab.egm.io/FrameworkContract",
+        "Lot": "https://vocab.egm.io/Lot",
+        "RebillingContract": "https://vocab.egm.io/RebillingContract",
+        "Supplier": "https://vocab.egm.io/Supplier",
+        "billingPeriodicity": "https://vocab.egm.io/billingPeriodicity",
+        "buyer": "https://vocab.egm.io/buyer",
+        "clientReference": "https://vocab.egm.io/clientReference",
+        "component": "https://vocab.egm.io/component",
+        "contractAccount": "https://vocab.egm.io/contractAccount",
+        "contractedPrice": "https://vocab.egm.io/contractedPrice",
+        "contractStatus": "https://vocab.egm.io/contractStatus",
+        "customer": "https://vocab.egm.io/customer",
+        "lotNumber": "https://vocab.egm.io/lotNumber",
+        "measureType": "https://vocab.egm.io/measureType",
+        "offerLabel": "https://vocab.egm.io/offerLabel",
+        "offerName": "https://vocab.egm.io/offerName",
+        "priceType": "https://vocab.egm.io/priceType",
+        "priceUnit": "https://vocab.egm.io/priceUnit",
+        "pricingGroup": "https://vocab.egm.io/pricingGroup",
+        "product": "https://vocab.egm.io/product",
+        "referenceSource": "https://vocab.egm.io/referenceSource",
+        "relatedContract": "https://vocab.egm.io/relatedContract",
+        "renewalStatus": "https://vocab.egm.io/renewalStatus",
+        "supplier": "https://vocab.egm.io/supplier",
+        "supplierReference": "https://vocab.egm.io/supplierReference",
+        "supplierSiteGroup": "https://vocab.egm.io/supplierSiteGroup",
+        "timeClass": "https://vocab.egm.io/timeClass",
+        "volumeSource": "https://vocab.egm.io/volumeSource"
+    }
+}

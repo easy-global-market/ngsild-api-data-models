@@ -1,0 +1,33 @@
+{
+    "@context": {
+        "Asset": "https://vocab.egm.io/Asset",
+        "Building": "https://vocab.egm.io/Building",
+        "BuildingAutomationSystem": "https://vocab.egm.io/BuildingAutomationSystem",
+        "Site": "https://vocab.egm.io/Site",
+        "Space": "https://vocab.egm.io/Space",
+        "Storey": "https://vocab.egm.io/Storey",
+        "Usage": "https://vocab.egm.io/Usage",
+        "assetCategory": "https://vocab.egm.io/assetCategory",
+        "automationFunctions": "https://vocab.egm.io/automationFunctions",
+        "bacsStatus": "https://vocab.egm.io/bacsStatus",
+        "elevation": "https://vocab.egm.io/elevation",
+        "floorArea": "https://vocab.egm.io/floorArea",
+        "functionalZone": "https://vocab.egm.io/functionalZone",
+        "hasSchedule": "https://vocab.egm.io/hasSchedule",
+        "hasUsage": "https://vocab.egm.io/hasUsage",
+        "hvacPower": "https://vocab.egm.io/hvacPower",
+        "installationDate": "https://vocab.egm.io/installationDate",
+        "lastInspectionDate": "https://vocab.egm.io/lastInspectionDate",
+        "level": "https://vocab.egm.io/level",
+        "nextInspectionDate": "https://vocab.egm.io/nextInspectionDate",
+        "nomenclatureSource": "https://vocab.egm.io/nomenclatureSource",
+        "occupancy": "https://vocab.egm.io/occupancy",
+        "occupants": "https://vocab.egm.io/occupants",
+        "refBuilding": "https://vocab.egm.io/refBuilding",
+        "rnb": "https://vocab.egm.io/rnb",
+        "rnbId": "https://vocab.egm.io/rnbId",
+        "spaceType": "https://vocab.egm.io/spaceType",
+        "temperatureSetpoint": "https://vocab.egm.io/temperatureSetpoint",
+        "thresholds": "https://vocab.egm.io/thresholds"
+    }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "urn:ngsi-ld:ComplianceEvidence:example-town-hall-bacs-inspection",
+  "type": "ComplianceEvidence",
+  "name": {
+    "type": "Property",
+    "value": "Inspection BACS 2025 – Hôtel de ville"
+  },
+  "refBuilding": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Building:example-town-hall"
+  },
+  "regulation": {
+    "type": "Property",
+    "value": "bacs"
+  },
+  "evidenceType": {
+    "type": "Property",
+    "value": "bacsInspectionReport"
+  },
+  "issuedAt": {
+    "type": "Property",
+    "value": "2025-03-15T00:00:00Z"
+  },
+  "validUntil": {
+    "type": "Property",
+    "value": "2030-03-15T00:00:00Z"
+  },
+  "documentUrl": {
+    "type": "Property",
+    "value": "data:application/pdf;base64,JVBERi0xLjQK"
+  }
+}

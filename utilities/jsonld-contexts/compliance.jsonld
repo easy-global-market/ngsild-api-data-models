@@ -1,0 +1,10 @@
+{
+    "@context": {
+        "ComplianceEvidence": "https://vocab.egm.io/ComplianceEvidence",
+        "documentUrl": "https://vocab.egm.io/documentUrl",
+        "evidenceType": "https://vocab.egm.io/evidenceType",
+        "issuedAt": "https://vocab.egm.io/issuedAt",
+        "regulation": "https://vocab.egm.io/regulation",
+        "validUntil": "https://vocab.egm.io/validUntil"
+    }
+}

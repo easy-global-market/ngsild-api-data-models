@@ -1,0 +1,16 @@
+{
+  "id": "urn:ngsi-ld:Cabinet:example-town-hall-main-board",
+  "type": "Cabinet",
+  "name": {
+    "type": "Property",
+    "value": "Tableau général basse tension"
+  },
+  "cabinetId": {
+    "type": "Property",
+    "value": "TGBT"
+  },
+  "isPartOf": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Space:example-town-hall-technical-room"
+  }
+}

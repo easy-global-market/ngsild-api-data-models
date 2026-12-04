@@ -1,0 +1,28 @@
+{
+  "id": "urn:ngsi-ld:BillingAccount:example-town",
+  "type": "BillingAccount",
+  "name": {
+    "type": "Property",
+    "value": "Compte Commune de Démo"
+  },
+  "reference": {
+    "type": "Property",
+    "value": "CC-0001"
+  },
+  "holder": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Organization:example-town"
+  },
+  "chorusSiret": {
+    "type": "Property",
+    "value": "99999999900018"
+  },
+  "serviceCode": {
+    "type": "Property",
+    "value": "ENERGIE"
+  },
+  "legalCommitmentNumber": {
+    "type": "Property",
+    "value": "EJ-0001"
+  }
+}

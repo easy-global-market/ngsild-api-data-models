@@ -1,0 +1,15 @@
+{
+    "@context": [
+        "https://easy-global-market.github.io/ngsild-api-data-models/twinPicks/jsonld-contexts/twinPicks-compound.jsonld",
+        "https://easy-global-market.github.io/ngsild-api-data-models/environment/jsonld-contexts/environment.jsonld",
+        "https://easy-global-market.github.io/ngsild-api-data-models/weather/jsonld-contexts/weather.jsonld",
+        "https://easy-global-market.github.io/ngsild-api-data-models/common/jsonld-contexts/common.jsonld",
+        "https://easy-global-market.github.io/ngsild-api-data-models/building/jsonld-contexts/building.jsonld",
+        "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/metering.jsonld",
+        "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/procurement.jsonld",
+        "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/billing.jsonld",
+        "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/energyPerformance.jsonld",
+        "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/compliance.jsonld",
+        "https://easy-global-market.github.io/ngsild-api-data-models/utilities/jsonld-contexts/operat.jsonld"
+    ]
+}

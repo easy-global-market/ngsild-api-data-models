@@ -1,0 +1,82 @@
+{
+  "id": "urn:ngsi-ld:Space:example-town-hall-reception",
+  "type": "Space",
+  "name": {
+    "type": "Property",
+    "value": "Accueil"
+  },
+  "spaceType": {
+    "type": "Property",
+    "value": "space"
+  },
+  "functionalZone": {
+    "type": "Property",
+    "value": "Accueil"
+  },
+  "floorArea": {
+    "type": "Property",
+    "value": 120,
+    "unitCode": "MTK"
+  },
+  "location": {
+    "type": "GeoProperty",
+    "value": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            7.05,
+            43.62
+          ],
+          [
+            7.0503,
+            43.62
+          ],
+          [
+            7.0503,
+            43.6202
+          ],
+          [
+            7.05,
+            43.6202
+          ],
+          [
+            7.05,
+            43.62
+          ]
+        ]
+      ]
+    }
+  },
+  "isPartOf": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Storey:example-town-hall-ground-floor"
+  },
+  "hasSchedule": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:WeeklySchedule:example-office-hours"
+  },
+  "occupancy": {
+    "type": "Property",
+    "value": 4,
+    "observedAt": "2026-12-01T09:00:00Z"
+  },
+  "temperature": {
+    "type": "Property",
+    "value": 20.5,
+    "unitCode": "CEL",
+    "observedAt": "2026-12-01T09:00:00Z"
+  },
+  "temperatureSetpoint": {
+    "type": "Property",
+    "value": 20,
+    "unitCode": "CEL",
+    "observedAt": "2026-12-01T09:00:00Z"
+  },
+  "co2": {
+    "type": "Property",
+    "value": 650,
+    "unitCode": "59",
+    "observedAt": "2026-12-01T09:00:00Z"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "urn:ngsi-ld:EnergyTarget:example-town-hall-tertiary-decree",
+  "type": "EnergyTarget",
+  "name": {
+    "type": "Property",
+    "value": "Décret tertiaire 2030"
+  },
+  "refBuilding": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Building:example-town-hall"
+  },
+  "targetSource": {
+    "type": "Property",
+    "value": "tertiaryDecree"
+  },
+  "referenceYear": {
+    "type": "Property",
+    "value": 2020
+  },
+  "targetYear": {
+    "type": "Property",
+    "value": 2030
+  },
+  "reductionPercent": {
+    "type": "Property",
+    "value": 40,
+    "unitCode": "P1"
+  },
+  "climateAdjusted": {
+    "type": "Property",
+    "value": true
+  }
+}

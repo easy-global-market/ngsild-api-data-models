@@ -23,6 +23,7 @@
         "freezingLevelHeight": "https://vocab.egm.io/freezingLevelHeight",
         "growingDegreeDays": "https://vocab.egm.io/growingDegreeDays",
         "gustSpeed": "https://vocab.egm.io/gustSpeed",
+        "hasWeatherInformation": "https://vocab.egm.io/hasWeatherInformation",
         "heatingDegreeDays": "https://vocab.egm.io/heatingDegreeDays",
         "humidity": "https://vocab.egm.io/humidity",
         "illuminance": "https://vocab.egm.io/illuminance",

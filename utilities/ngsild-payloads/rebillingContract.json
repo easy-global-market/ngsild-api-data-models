@@ -1,0 +1,59 @@
+{
+  "id": "urn:ngsi-ld:RebillingContract:example-cafeteria",
+  "type": "RebillingContract",
+  "name": {
+    "type": "Property",
+    "value": "Refacturation cafétéria"
+  },
+  "reference": {
+    "type": "Property",
+    "value": "RF-0001"
+  },
+  "status": {
+    "type": "Property",
+    "value": "active"
+  },
+  "customer": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Person:example-tenant"
+  },
+  "billingPeriodicity": {
+    "type": "Property",
+    "value": "monthly"
+  },
+  "startDate": {
+    "type": "Property",
+    "value": "2026-01-01T00:00:00Z"
+  },
+  "volumeSource": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:ConnectivityNode:example-town-hall-cafeteria",
+    "datasetId": "urn:ngsi-ld:Dataset:volumeSource:1",
+    "product": {
+      "type": "Property",
+      "value": "electricity"
+    },
+    "measureType": {
+      "type": "Property",
+      "value": "index"
+    },
+    "validFrom": {
+      "type": "Property",
+      "value": "2026-01-01T00:00:00Z"
+    }
+  },
+  "unitPrice": {
+    "type": "Property",
+    "value": 0.21,
+    "unitCode": "EUR",
+    "datasetId": "urn:ngsi-ld:Dataset:unitPrice:electricity:2026",
+    "product": {
+      "type": "Property",
+      "value": "electricity"
+    },
+    "validFrom": {
+      "type": "Property",
+      "value": "2026-01-01T00:00:00Z"
+    }
+  }
+}

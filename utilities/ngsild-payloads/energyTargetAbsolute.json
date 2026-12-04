@@ -1,0 +1,32 @@
+{
+  "id": "urn:ngsi-ld:EnergyTarget:example-town-hall-absolute-2030",
+  "type": "EnergyTarget",
+  "name": {
+    "type": "Property",
+    "value": "Objectif 95 kWh/m² en 2030"
+  },
+  "refBuilding": {
+    "type": "Relationship",
+    "object": "urn:ngsi-ld:Building:example-town-hall"
+  },
+  "targetSource": {
+    "type": "Property",
+    "value": "internal"
+  },
+  "referenceYear": {
+    "type": "Property",
+    "value": 2022
+  },
+  "targetYear": {
+    "type": "Property",
+    "value": 2030
+  },
+  "absoluteTarget": {
+    "type": "Property",
+    "value": 95
+  },
+  "climateAdjusted": {
+    "type": "Property",
+    "value": true
+  }
+}
