@@ -36,7 +36,9 @@ One example per type, in normalized form, in the `ngsild-payloads/` folder of th
 [common](../common/ngsild-payloads/), [building](../building/ngsild-payloads/),
 [weather](../weather/ngsild-payloads/weatherStation.json) and [utilities](ngsild-payloads/). They describe one
 fictitious town hall (`urn:ngsi-ld:<Type>:example-…`) and link to each other: its building, meter and sub-meter, supply
-contract, invoice, energy action and target, BACS and OPERAT declaration. All names and identifiers are fictitious.
+contract, invoice, energy action and target, BACS and OPERAT declaration. A few targets have no example of their own
+(supplier and distributor organizations, the parent invoice of the credit note, the main board input, the technical
+room, the roof weather station). All names and identifiers are fictitious.
 Send them with the `utilities-compound` context in the `Link` header.
 
 ## Rules
@@ -48,7 +50,10 @@ Send them with the `utilities-compound` context in the `Link` header.
   context is `@protected`, and a later redefinition is a JSON-LD error.
 - Our files come after `twinPicks-compound`, so they decide when a term is defined in both. Today this only concerns
   `startDate` and `endDate`: `https://vocab.egm.io/…` here (as in `energy-compound`, used by the invoices already in
-  production), `http://www.w3.org/ns/dcat#…` in `twinPicks-compound`.
+  production), `https://www.w3.org/ns/dcat#…` in `twinPicks-compound`. `utility-management-compound` imports
+  `twinPicks-compound` last, so it resolves them to the dcat URIs: data of the energy types must not be written
+  through it. Checked on 2026-12-04: no energy type holds the dcat dates on CARF, EGM_SHOWCASE or stellio-dev (only
+  the `dcat:Dataset` entities of Twin Picks, where dcat is right), and Building Management reads neither term.
 - Adding a term to an existing file imported by other offers changes how their data is read if they hold that term in
   the default namespace: check the tenants first.
 

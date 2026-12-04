@@ -2,7 +2,6 @@
     "@context": {
         "DataPoint": "https://vocab.egm.io/DataPoint",
         "DegreeDays": "https://vocab.egm.io/DegreeDays",
-        "hasWeatherInformation": "https://vocab.egm.io/hasWeatherInformation",
         "WeatherForcasted": "https://vocab.egm.io/WeatherForcasted",
         "WeatherInformation": "https://vocab.egm.io/WeatherInformation",
         "WeatherObserved": "https://vocab.egm.io/WeatherObserved",
@@ -24,6 +23,7 @@
         "freezingLevelHeight": "https://vocab.egm.io/freezingLevelHeight",
         "growingDegreeDays": "https://vocab.egm.io/growingDegreeDays",
         "gustSpeed": "https://vocab.egm.io/gustSpeed",
+        "hasWeatherInformation": "https://vocab.egm.io/hasWeatherInformation",
         "heatingDegreeDays": "https://vocab.egm.io/heatingDegreeDays",
         "humidity": "https://vocab.egm.io/humidity",
         "illuminance": "https://vocab.egm.io/illuminance",

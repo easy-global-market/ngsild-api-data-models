@@ -88,7 +88,6 @@
         "transmittedAt": "https://vocab.egm.io/transmittedAt",
         "usageIndicators": "https://vocab.egm.io/usageIndicators",
         "validationMessage": "https://vocab.egm.io/validationMessage",
-        "weatherStation": "https://vocab.egm.io/weatherStation",
         "weeklyOpeningHours": "https://vocab.egm.io/weeklyOpeningHours"
     }
 }
