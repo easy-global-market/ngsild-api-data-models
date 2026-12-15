@@ -6,6 +6,7 @@
         "ElectricalCabinet": "https://vocab.egm.io/ElectricalCabinet",
         "activeEnergy": "https://vocab.egm.io/activeEnergy",
         "activePower": "https://vocab.egm.io/activePower",
+        "adjustmentGap": "https://vocab.egm.io/adjustmentGap",
         "apparentPower": "https://vocab.egm.io/apparentPower",
         "cabinetId": "https://vocab.egm.io/cabinetId",
         "comment": "https://vocab.egm.io/comment",
