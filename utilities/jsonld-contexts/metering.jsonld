@@ -33,6 +33,7 @@
         "power": "https://vocab.egm.io/power",
         "powerFactor": "https://vocab.egm.io/powerFactor",
         "providedBy": "https://vocab.egm.io/providedBy",
+        "pulseWeight": "https://vocab.egm.io/pulseWeight",
         "reactiveEnergy": "https://vocab.egm.io/reactiveEnergy",
         "reactivePower": "https://vocab.egm.io/reactivePower",
         "relatedDeliveryPoint": "https://vocab.egm.io/relatedDeliveryPoint",
