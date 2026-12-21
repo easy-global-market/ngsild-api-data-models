@@ -8,6 +8,7 @@
         "name": "https://schema.org/name",
         "repetitionRulePerActivationDay": "https://vocab.egm.io/repetitionRulePerActivationDay",
         "startTime": "https://vocab.egm.io/startTime",
+        "timeZone": "https://vocab.egm.io/timeZone",
         "status": "https://vocab.egm.io/status",
         "warnings": "https://vocab.egm.io/warnings"
     }
