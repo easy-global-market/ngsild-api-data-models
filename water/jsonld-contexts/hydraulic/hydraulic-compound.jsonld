@@ -2,6 +2,6 @@
   "@context": [
     "https://easy-global-market.github.io/ngsild-api-data-models/device/jsonld-contexts/deviceMeasurement.jsonld",
     "https://easy-global-market.github.io/ngsild-api-data-models/water/jsonld-contexts/hydraulic/hydraulic.jsonld",
-    "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context-v1.8.jsonld"
+    "https://uri.etsi.org/ngsi-ld/v1/ngsi-ld-core-context-v1.9.jsonld"
   ]
 }
