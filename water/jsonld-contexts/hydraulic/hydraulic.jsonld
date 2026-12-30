@@ -1,0 +1,11 @@
+{
+  "@context": {
+    "Tank": "https://smartdatamodels.org/dataModel.WaterDistributionManagementEPANET/Tank",
+    "Pump": "https://smartdatamodels.org/dataModel.WaterDistributionManagementEPANET/Pump",
+    "startsAt": "https://smartdatamodels.org/dataModel.WaterDistributionManagementEPANET/startsAt",
+    "capacity": "https://vocab.egm.io/capacity",
+    "isRunning": "https://vocab.egm.io/isRunning",
+    "dischargePressure": "https://vocab.egm.io/dischargePressure",
+    "description": "http://purl.org/dc/terms/description"
+  }
+}
